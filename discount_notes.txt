@@ -1,0 +1,11 @@
+Feature: Subtotal and Discount Calculation (Gaelle Nasrallah)
+
+Behavior:
+- Calculates line totals and order subtotal.
+- Applies a 10% discount when subtotal >= 50; 0% discount when subtotal < 50.
+- Returns 0 for subtotal, discount, and final amount on an empty order.
+
+Tested:
+- Empty order (0 items)
+- Subtotal below 50 (no discount)
+- Subtotal equal to 50 and above 50 (10% discount applied)
